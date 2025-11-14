@@ -1,0 +1,111 @@
+.registerPage {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: auto;
+  padding: 1rem 0.75rem;
+  background-color: var(--gray-100);
+  min-height: 100%;
+}
+
+.registerContainer {
+  padding: 15 0 0 0;
+  width: 100%;
+  max-width: 480px;
+  margin: 0 auto;
+}
+
+.registerCard {
+  background-color: white;
+  border-radius: 8px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+  padding: 1.25rem;
+  width: 100%;
+}
+
+.registerHeader {
+  margin-bottom: 0.5rem;
+  text-align: center;
+  width: 100%;
+}
+
+.registerTitle {
+  font-size: 1.25rem;
+  font-weight: 600;
+  color: var(--gray-900);
+  margin-bottom: 0.125rem;
+}
+
+.registerSubtitle {
+  color: var(--gray-600);
+  font-size: 0.8rem;
+  max-width: 100%;
+}
+
+.registerForm {
+  display: flex;
+  flex-direction: column;
+  gap: 0rem;
+  width: 100%;
+}
+
+.formRow {
+  display: flex;
+  gap: 0.75rem;
+  width: 100%;
+}
+
+.registerFooter {
+  margin-top: 0.75rem;
+  text-align: center;
+  color: var(--gray-600);
+  font-size: 0.875rem;
+  width: 100%;
+}
+
+.loginLink {
+  color: var(--primary-color);
+  font-weight: 600;
+  text-decoration: none;
+}
+
+.loginLink:hover {
+  text-decoration: underline;
+}
+
+/* Responsive styles */
+/* Tablet */
+@media (max-width: 768px) {
+  .registerContainer {
+    max-width: 450px;
+  }
+  
+  .registerCard {
+    padding: 1.125rem;
+  }
+}
+
+/* Mobile */
+@media (max-width: 640px) {
+  .registerContainer {
+    max-width: 100%;
+  }
+  
+  .registerCard {
+    padding: 1rem;
+    border-radius: 6px;
+  }
+  
+  .formRow {
+    flex-direction: column;
+    gap: 0.5rem;
+  }
+  
+  .registerTitle {
+    font-size: 1.25rem;
+  }
+  
+  .registerPage {
+    padding: 0.5rem;
+  }
+}
